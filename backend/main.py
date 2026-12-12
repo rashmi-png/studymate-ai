@@ -9,10 +9,14 @@ load_dotenv()
 app = FastAPI(title="StudyMate AI API", version="2.0.0")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5153",
-        "http://127.0.0.1:5153",
-    ],
+    
+allow_origins=[
+    "http://localhost:5153",
+    "http://127.0.0.1:5153",
+    "https://studymate-ai-c2925.web.app",
+    "https://studymate-ai-c2925.firebaseapp.com",
+],
+
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
